@@ -13,8 +13,7 @@ local CurrentJob = game.JobId
 
 -- YOUR GITHUB RAW SCRIPT URL
 local SCRIPT_URL =
-"https://raw.githubusercontent.com/bisoysanita-ctrl/Roblox-Auto-Server-Hopper/main/ASH_V2.lua"
-
+"https://raw.githubusercontent.com/bisoysanita-ctrl/Roblox-Auto-Server-Hopper./main/ASH_V2.lua"
 local CONFIG_FILE = "ASH_V2_Config.json"
 
 local Config = {
